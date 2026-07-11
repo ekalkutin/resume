@@ -5,6 +5,13 @@ import { SOCIAL_LINKS } from 'client/constants/socials';
 import styles from './styles.module.css';
 
 export const Footer: React.FC = () => {
+  const currentYear = new Date().getFullYear();
+  const currentDate = new Date().toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+  });
+
   return (
     <footer className={styles.footer}>
       <ul className={styles.socials}>
@@ -22,6 +29,12 @@ export const Footer: React.FC = () => {
       <a href='https://github.com/ekalkutin/resume'>
         <div>Designed &amp; Built by Evgenii Kalkutin</div>
       </a>
+
+      <div className={styles.copyright}>
+        &copy; {currentYear} Evgenii Kalkutin. All rights reserved.
+      </div>
+
+      <div className={styles.date}>Last updated: {currentDate}</div>
     </footer>
   );
 };
