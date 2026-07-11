@@ -9,6 +9,17 @@ type Experience = {
 
 export const experiences: Experience[] = [
   {
+    company: 'RB Group',
+    position: 'Technical Lead',
+    dateRange: 'NOV 2025 - Present',
+    description: 'Leading a team for developing complex project management software.',
+    achievements: [
+      'Leading development team for complex project management platform',
+      'Architecting scalable solutions for enterprise clients',
+      'Implementing best practices and technical standards across the team',
+    ],
+  },
+  {
     company: 'Fabit',
     position: 'Team Lead',
     dateRange: 'APR 2022 - JAN 2025',
