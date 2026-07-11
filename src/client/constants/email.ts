@@ -1,1 +1,1 @@
-export const EMAIL = 'inbox-resume@kalkutin.dev';
+export const EMAIL = 'evgenii.kalkutin@gmail.com';
