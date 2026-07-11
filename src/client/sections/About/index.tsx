@@ -14,11 +14,12 @@ export const About: React.FC = () => {
         <div>
           <div>
             <p>
-              Hello! My name is Evgenii and I enjoy creating things that live on
-              the internet. My interest in web development started back in 2013
-              when I decided to try making personal blog — turns out hacking
-              together a custom reblog button taught me a lot about HTML &amp;
-              CSS!
+              Passionate full-stack engineer with 13+ years of experience crafting 
+              high-performance, scalable web applications. I specialize in designing 
+              and building elegant solutions that seamlessly blend modern design with 
+              robust architecture. My journey began in 2013, driven by curiosity about 
+              web technologies, and has evolved into a deep passion for creating 
+              exceptional digital experiences that deliver measurable impact.
             </p>
             <p>
               Here are a few technologies I&apos;ve been working with recently:
